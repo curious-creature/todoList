@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.todos-bg-container {
+    background-color: #f9fbfe;
+    height: 100vh;
+}
+
+.todo-heading {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    color: #f8f8ff;
+    font-size: 46px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.create-task-heading {
+    margin-top: 90px;
+    font-family: "Roboto", sans-serif;
+    color: #00eaff;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.todo-items-heading {
+    font-family: "Roboto";
+    color: #38f9d7;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.todo-items-container {
+    margin: 0px;
+    padding: 0px;
+}
+
+.todo-item-container {
+    margin-top: 15px;
+}
+
+.todo-user-input {
+    background-color: white;
+    height: 60px;
+    width: 100%;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e4e7eb;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+.add-todo-button {
+    color: white;
+    background-color: #4c63b6;
+    width: 100px;
+    font-family: "Roboto";
+    font-size: 16px;
+    border-width: 0px;
+    border-radius: 12px;
+    margin-top: 12px;
+    margin-bottom: 50px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.button {
+    color: white;
+    background-color: #4c63b6;
+    font-family: "Roboto";
+    font-size: 18px;
+    border-width: 0px;
+    border-radius: 4px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.button:hover {
+    background-color: #0d1c53;
+}
+
+.label-container {
+    background-color: #e6f6ff;
+    width: 100%;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #096f92;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+    border-radius: 4px;
+}
+
+.checkbox-input {
+    width: 20px;
+    height: 20px;
+    margin-top: 12px;
+    margin-right: 12px;
+}
+
+.checkbox-label {
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 400;
+    width: 82%;
+    margin: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 5px;
+}
+
+.delete-icon-container {
+    text-align: right;
+    width: 18%;
+}
+
+.delete-icon {
+    padding: 15px;
+}
+
+.checked {
+    text-decoration: line-through;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 25px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.inner-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #4caf50;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-family: "Roboto";
+    line-height: 25px;
+    transition: width 0.4s ease-in-out;
+}
+
+body {
+    background: linear-gradient(120deg, #0f0c29, #302b63, #24243e);
+    background-size: 400% 400%;
+    animation: gradientMovement 15s ease infinite;
+}
+
+@keyframes gradientMovement {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.add-todo-button {
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00c6ff;
+    transition: transform 0.2s ease;
+}
+
+.add-todo-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00c6ff;
+}
